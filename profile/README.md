@@ -19,7 +19,7 @@
 <a href="#"><img src="https://img.shields.io/badge/license-Mac%20License-lightgrey?style=flat" alt="license"/></a>
 <a href="#"><img src="https://img.shields.io/badge/platform-macOS-blue?style=flat" alt="platform"/></a>
 
-<img src="https://heyfocus.com/uploads/1696056286-cleanshot-2023-09-29-at-23-18-50-2x-jpg" width="824" alt="Screenshot"/>
+<img src="https://cdn.mos.cms.futurecdn.net/DrYtq9LRW8DaHjsvFjhDgj.jpg" width="824" alt="Screenshot"/>
 
 </div>
 
